@@ -1,0 +1,19 @@
+From a PDF to a question-answering AI, in 5 files. Here is the full GraphRAG series I just worked through.
+
+Plain RAG finds text that sounds similar to your question. It struggles when the answer needs connecting facts across documents, following relationships, or seeing the big picture ("what are the main themes?"). GraphRAG fixes that by storing facts as a knowledge graph: entities and the relationships between them.
+
+The series, in the order I would read it:
+
+1️⃣ The guide: why GraphRAG, and when NOT to use it
+2️⃣ Build: turn a research paper into a clean knowledge graph (578 entities, 672 relationships, 95% connected)
+3️⃣ Ask (LangChain): a router sends each question to vector search, a graph query, or both
+4️⃣ Summarize (LlamaIndex): group the graph into communities and answer big-picture questions
+5️⃣ Design: plan the graph (ontology) for real domains like financial filings and social media
+
+The idea that clicked for me: embeddings and communities are not the same thing. Embeddings ask "do these sound alike?" Communities ask "are these linked?" "Livestock" and "Methane" sound nothing alike, but the graph links them (livestock emits methane), so they end up in the same community.
+
+Everything runs on Azure AI Foundry with Entra ID login: zero API keys. Embeddings run locally. Along the way I hit four surprises, from a library sending my login token as an API key to a "Neo4j outage" that was really corporate TLS inspection. All in the document below 👇
+
+Which would you start with for your own documents: vector RAG, GraphRAG, or hybrid?
+
+#GraphRAG #KnowledgeGraph #RAG #Neo4j #LangChain #LlamaIndex #AzureAI #GenerativeAI

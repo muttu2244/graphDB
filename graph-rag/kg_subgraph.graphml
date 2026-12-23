@@ -1,0 +1,811 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="node_type" attr.type="string"/>
+<key id="d1" for="node" attr.name="label" attr.type="string"/>
+<key id="d0" for="node" attr.name="color" attr.type="string"/>
+<graph edgedefault="directed"><node id="Attention Is All You Need">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Attention Is All You Need</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Ashish Vaswani">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Ashish Vaswani</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Noam Shazeer">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Noam Shazeer</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Niki Parmar">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Niki Parmar</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Jakob Uszkoreit">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Jakob Uszkoreit</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Llion Jones">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Llion Jones</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Aidan N. Gomez">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Aidan N. Gomez</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Lukasz Kaiser">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Lukasz Kaiser</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Google Brain">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Google Brain</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Google Research">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Google Research</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="University Of Toronto">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">University Of Toronto</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Transformer">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Transformer</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Ashish">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Ashish</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Illia">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Illia</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="English Constituency Parsing">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">English Constituency Parsing</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Global Dependencies">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Global Dependencies</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Averaging Attention-Weighted Positions">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Averaging Attention-Weighted Positions</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Transduction Model">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Transduction Model</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Encoder-Decoder Structure">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Encoder-Decoder Structure</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Paper 17">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Paper 17</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Paper 18">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Paper 18</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Paper 9">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Paper 9</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Attention">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Attention</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Attention-Based Models">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Attention-Based Models</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Text">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Text</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Attention Mechanisms">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Attention Mechanisms</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Self-Attention">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Self-Attention</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Scaled Dot-Product Attention">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Scaled Dot-Product Attention</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Multi-Head Attention">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Multi-Head Attention</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Parameter-Free Position Representation">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Parameter-Free Position Representation</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Parallelization">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Parallelization</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="P100 Gpus">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">P100 Gpus</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Point-Wise Fully Connected Layers">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Point-Wise Fully Connected Layers</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Discriminative Training">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Discriminative Training</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Multi-Headed Self-Attention">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Multi-Headed Self-Attention</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Local Restricted Attention Mechanisms">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Local Restricted Attention Mechanisms</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Bleu">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Bleu</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Newstest2014">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Newstest2014</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="English-To-German Translation">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">English-To-German Translation</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Wsj Section 23">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Wsj Section 23</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Table 4">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Table 4</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Translation Tasks">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Translation Tasks</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Wmt 2014 English-To-German">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Wmt 2014 English-To-German</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="English-To-French Translation Tasks">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">English-To-French Translation Tasks</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Encoder">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Encoder</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Decoder">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Decoder</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Translation Quality">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Translation Quality</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Rnn Sequence-To-Sequence Models">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Rnn Sequence-To-Sequence Models</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Recurrent Neural Network Grammars">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Recurrent Neural Network Grammars</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Berkeley-Parser">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Berkeley-Parser</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Recurrent Or Convolutional Layers">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Recurrent Or Convolutional Layers</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Wsj">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Wsj</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Wsj Training Set">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Wsj Training Set</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Wmt 2014 English-French">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Wmt 2014 English-French</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Long-Distance Dependencies">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Long-Distance Dependencies</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Sequence Modeling">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Sequence Modeling</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Transduction">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Transduction</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Recurrent Network">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Recurrent Network</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Input Sequence Of Symbol Representations">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Input Sequence Of Symbol Representations</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Continuous Representations">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Continuous Representations</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Multi-Head Self-Attention Mechanism">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Multi-Head Self-Attention Mechanism</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Auto-Regressive Property">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Auto-Regressive Property</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Residual Connections">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Residual Connections</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Layer Normalization">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Layer Normalization</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Sequence Transduction Models">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Sequence Transduction Models</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Recurrent Neural Networks">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Recurrent Neural Networks</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Convolutional Neural Networks">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Convolutional Neural Networks</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Softmax">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Softmax</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Embeddings">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Embeddings</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Transduction Problems">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Transduction Problems</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Model">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Model</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Machine Translation Tasks">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Machine Translation Tasks</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Wmt 2014 English-To-German Translation Task">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Wmt 2014 English-To-German Translation Task</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Wmt 2014 English-To-French Translation Task">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Wmt 2014 English-To-French Translation Task</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Strong Structural Constraints">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Strong Structural Constraints</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Longer Output Than Input">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Longer Output Than Input</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Jakob">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Jakob</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Rnns">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Rnns</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Intra-Attention">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Intra-Attention</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Reading Comprehension">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Reading Comprehension</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Abstractive Summarization">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Abstractive Summarization</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Textual Entailment">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Textual Entailment</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Task-Independent Sentence Representations">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Task-Independent Sentence Representations</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Sequence Length">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Sequence Length</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Representation Dimension">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Representation Dimension</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Noam">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Noam</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Illegal Connections">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Illegal Connections</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Figure 2">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Figure 2</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Queries">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Queries</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Keys">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Keys</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Values">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Values</data>
+  <data key="d2">__Entity__</data>
+</node>
+<node id="Learned Linear Projections">
+  <data key="d0">#BDC3C7</data>
+  <data key="d1">Learned Linear Projections</data>
+  <data key="d2">__Entity__</data>
+</node>
+<edge source="Attention Is All You Need" target="Ashish Vaswani">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Attention Is All You Need" target="Noam Shazeer">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Attention Is All You Need" target="Niki Parmar">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Attention Is All You Need" target="Jakob Uszkoreit">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Attention Is All You Need" target="Llion Jones">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Attention Is All You Need" target="Aidan N. Gomez">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Attention Is All You Need" target="Lukasz Kaiser">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Ashish Vaswani" target="Google Brain">
+  <data key="d3">AFFILIATED_WITH</data>
+</edge>
+<edge source="Noam Shazeer" target="Google Brain">
+  <data key="d3">AFFILIATED_WITH</data>
+</edge>
+<edge source="Niki Parmar" target="Google Brain">
+  <data key="d3">AFFILIATED_WITH</data>
+</edge>
+<edge source="Niki Parmar" target="Google Research">
+  <data key="d3">AFFILIATED_WITH</data>
+</edge>
+<edge source="Jakob Uszkoreit" target="Google Brain">
+  <data key="d3">AFFILIATED_WITH</data>
+</edge>
+<edge source="Jakob Uszkoreit" target="Google Research">
+  <data key="d3">AFFILIATED_WITH</data>
+</edge>
+<edge source="Llion Jones" target="Google Research">
+  <data key="d3">AFFILIATED_WITH</data>
+</edge>
+<edge source="Aidan N. Gomez" target="University Of Toronto">
+  <data key="d3">AFFILIATED_WITH</data>
+</edge>
+<edge source="Lukasz Kaiser" target="Google Brain">
+  <data key="d3">AFFILIATED_WITH</data>
+</edge>
+<edge source="Transformer" target="Ashish Vaswani">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Transformer" target="Noam Shazeer">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Transformer" target="Niki Parmar">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Transformer" target="Jakob Uszkoreit">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Transformer" target="Ashish">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Transformer" target="Illia">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Transformer" target="Attention Is All You Need">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="English Constituency Parsing">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+<edge source="Transformer" target="Global Dependencies">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="Averaging Attention-Weighted Positions">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="Transduction Model">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="Encoder-Decoder Structure">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="Paper 17">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="Paper 18">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="Paper 9">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="Attention">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="Attention-Based Models">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="Text">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Transformer" target="Attention Mechanisms">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="Self-Attention">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="Scaled Dot-Product Attention">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="Multi-Head Attention">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="Parameter-Free Position Representation">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="Parallelization">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="P100 Gpus">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="Point-Wise Fully Connected Layers">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="Discriminative Training">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="Multi-Headed Self-Attention">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="Local Restricted Attention Mechanisms">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Transformer" target="Bleu">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+<edge source="Transformer" target="Newstest2014">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+<edge source="Transformer" target="English-To-German Translation">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+<edge source="Transformer" target="Wsj Section 23">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+<edge source="Transformer" target="Table 4">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+<edge source="Transformer" target="Translation Tasks">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+<edge source="Transformer" target="Wmt 2014 English-To-German">
+  <data key="d3">TRAINED_ON</data>
+</edge>
+<edge source="Transformer" target="English-To-French Translation Tasks">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+<edge source="Transformer" target="Encoder">
+  <data key="d3">PART_OF</data>
+</edge>
+<edge source="Transformer" target="Decoder">
+  <data key="d3">PART_OF</data>
+</edge>
+<edge source="Transformer" target="Translation Quality">
+  <data key="d3">OUTPERFORMS</data>
+</edge>
+<edge source="Transformer" target="Rnn Sequence-To-Sequence Models">
+  <data key="d3">OUTPERFORMS</data>
+</edge>
+<edge source="Transformer" target="Recurrent Neural Network Grammars">
+  <data key="d3">OUTPERFORMS</data>
+</edge>
+<edge source="Transformer" target="Berkeley-Parser">
+  <data key="d3">OUTPERFORMS</data>
+</edge>
+<edge source="Transformer" target="Recurrent Or Convolutional Layers">
+  <data key="d3">OUTPERFORMS</data>
+</edge>
+<edge source="Transformer" target="Wsj">
+  <data key="d3">TRAINED_ON</data>
+</edge>
+<edge source="Transformer" target="Wsj Training Set">
+  <data key="d3">TRAINED_ON</data>
+</edge>
+<edge source="Transformer" target="Wmt 2014 English-French">
+  <data key="d3">TRAINED_ON</data>
+</edge>
+<edge source="English Constituency Parsing" target="Strong Structural Constraints">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="English Constituency Parsing" target="Longer Output Than Input">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Attention Mechanisms" target="Long-Distance Dependencies">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Attention Mechanisms" target="Sequence Modeling">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Attention Mechanisms" target="Transduction">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Attention Mechanisms" target="Recurrent Network">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Self-Attention" target="Jakob">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Self-Attention" target="Rnns">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Self-Attention" target="Intra-Attention">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Self-Attention" target="Encoder">
+  <data key="d3">PART_OF</data>
+</edge>
+<edge source="Self-Attention" target="Decoder">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Self-Attention" target="Reading Comprehension">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Self-Attention" target="Abstractive Summarization">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Self-Attention" target="Textual Entailment">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Self-Attention" target="Task-Independent Sentence Representations">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Self-Attention" target="Sequence Length">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Self-Attention" target="Representation Dimension">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Scaled Dot-Product Attention" target="Noam">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Scaled Dot-Product Attention" target="Attention">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Scaled Dot-Product Attention" target="Illegal Connections">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Scaled Dot-Product Attention" target="Softmax">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Multi-Head Attention" target="Noam">
+  <data key="d3">PROPOSED_BY</data>
+</edge>
+<edge source="Multi-Head Attention" target="Attention">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Multi-Head Attention" target="Figure 2">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Multi-Head Attention" target="Scaled Dot-Product Attention">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Multi-Head Attention" target="Queries">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Multi-Head Attention" target="Keys">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Multi-Head Attention" target="Values">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Multi-Head Attention" target="Learned Linear Projections">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Encoder" target="Input Sequence Of Symbol Representations">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Encoder" target="Continuous Representations">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Encoder" target="Multi-Head Self-Attention Mechanism">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Decoder" target="Encoder">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Decoder" target="Auto-Regressive Property">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Decoder" target="Self-Attention">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Decoder" target="Multi-Head Attention">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Decoder" target="Continuous Representations">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Decoder" target="Residual Connections">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Decoder" target="Layer Normalization">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Sequence Transduction Models" target="Recurrent Neural Networks">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Sequence Transduction Models" target="Convolutional Neural Networks">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Sequence Transduction Models" target="Attention Mechanisms">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Sequence Transduction Models" target="Encoder">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Sequence Transduction Models" target="Decoder">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Sequence Transduction Models" target="Softmax">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Sequence Transduction Models" target="Embeddings">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Recurrent Neural Networks" target="Sequence Modeling">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Recurrent Neural Networks" target="Transduction Problems">
+  <data key="d3">USES</data>
+</edge>
+<edge source="Model" target="Attention Mechanisms">
+  <data key="d3">BASED_ON</data>
+</edge>
+<edge source="Model" target="Machine Translation Tasks">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+<edge source="Model" target="Wmt 2014 English-To-German Translation Task">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+<edge source="Model" target="Wmt 2014 English-To-French Translation Task">
+  <data key="d3">EVALUATED_ON</data>
+</edge>
+</graph></graphml>

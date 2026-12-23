@@ -1,0 +1,24 @@
+I turned "Attention Is All You Need" into a knowledge graph, with zero API keys.
+
+Most GraphRAG tutorials start with "paste your OPENAI_API_KEY here". I adapted a course notebook to run entirely on Azure AI Foundry with Microsoft Entra ID instead: az login, one endpoint URL, done. Nothing to leak, nothing to rotate.
+
+What the pipeline does:
+→ Loads the paper (PDF, text and JSON)
+→ Splits it into 107 chunks
+→ Uses an LLM (LangChain's LLMGraphTransformer) to extract entities and relationships against a fixed schema
+→ Deduplicates entities locally, with no extra API calls
+→ Stores everything in Neo4j
+
+The result: 578 entities, 672 relationships, and 95% of nodes connected.
+
+The surprisingly hard part was deduplication. Merging "Hinton" into "Geoffrey E Hinton" is easy. NOT merging "Encoder Stack" with "Decoder Stack", or "Attention Head 5" with "Attention Head 6", is the real work. A naive fuzzy match scores both pairs above 90.
+
+Two other things that broke along the way (fixes in the document below):
+• GPT-5.x deployments reject temperature=0
+• A Neo4j "unable to retrieve routing information" error that turned out to be corporate TLS inspection, not Neo4j
+
+Next up, Part 2: answering multi-hop questions with hybrid vector + graph retrieval.
+
+How are you handling entity deduplication in your knowledge graphs? Embeddings, fuzzy matching, or a second LLM pass?
+
+#GraphRAG #KnowledgeGraph #Neo4j #AzureAI #LLM #RAG #GenerativeAI
