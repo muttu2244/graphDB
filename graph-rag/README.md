@@ -284,8 +284,3 @@ The default models (`gpt-4.1-mini` and `gpt-4o`) accept `temperature=0`. If you 
 
 ---
 
-<div align="center">
-
-Built with ❤️ by **KrishAI Technologies** · Senior AI Consultant · Updated December 2026
-
-</div>
